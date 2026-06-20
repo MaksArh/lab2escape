@@ -4,8 +4,6 @@ using UnityEngine.Events;
 
 namespace EscapeRoom
 {
-    // The exit door. LMB opens it only while the player carries the required
-    // item; the prompt reflects the locked/unlocked state. Opening ends the game.
     public class DoorLock : Interactable
     {
         [SerializeField] private Hotbar hotbar;

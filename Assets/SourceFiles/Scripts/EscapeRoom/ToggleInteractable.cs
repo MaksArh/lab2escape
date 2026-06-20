@@ -3,8 +3,6 @@ using UnityEngine.Events;
 
 namespace EscapeRoom
 {
-    // Mechanic B: LMB flips an on/off state. Used for the UV-lamp puzzle
-    // (turn on -> reveal a hidden digit via onTurnedOn).
     public class ToggleInteractable : Interactable
     {
         [SerializeField] private bool state;

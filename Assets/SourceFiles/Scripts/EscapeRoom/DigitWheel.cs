@@ -4,7 +4,6 @@ using UnityEngine;
 
 namespace EscapeRoom
 {
-    // Mechanic A: one rotating digit (0-9) of a CodeLock. LMB +1, RMB -1.
     public class DigitWheel : Interactable
     {
         [SerializeField] private TMP_Text display;

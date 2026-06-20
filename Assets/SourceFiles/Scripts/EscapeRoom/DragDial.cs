@@ -3,8 +3,6 @@ using UnityEngine.Events;
 
 namespace EscapeRoom
 {
-    // Mechanic C: hold LMB and move the mouse horizontally to rotate a dial.
-    // Value runs -1..1; landing within tolerance of the target solves it once.
     public class DragDial : Interactable
     {
         [SerializeField] private Transform dial;

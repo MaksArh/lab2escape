@@ -3,8 +3,6 @@ using UnityEngine;
 
 namespace EscapeRoom
 {
-    // Bonus: central record of which puzzles are solved. Puzzles report in via
-    // MarkSolved(id) (wire it on their onSolved event); the mirror reads it.
     public class PuzzleTracker : MonoBehaviour
     {
         [SerializeField] private List<string> puzzleIds = new();

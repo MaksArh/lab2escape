@@ -10,8 +10,6 @@ namespace EscapeRoom
         [TextArea] public string hint;
     }
 
-    // Bonus: the talking mirror. LMB throws a sarcastic/creepy line; with a
-    // chance it hints the first unsolved puzzle instead (skipping solved ones).
     public class MirrorDialogue : Interactable
     {
         [SerializeField] private InteractionHUD hud;

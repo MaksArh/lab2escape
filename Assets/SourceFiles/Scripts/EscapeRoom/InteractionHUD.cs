@@ -4,8 +4,6 @@ using UnityEngine;
 
 namespace EscapeRoom
 {
-    // The whole UI surface: crosshair, interaction prompt, a transient dialogue
-    // line (mirror), and the win panel.
     public class InteractionHUD : MonoBehaviour
     {
         [SerializeField] private GameObject crosshair;

@@ -3,9 +3,6 @@ using UnityEngine.InputSystem;
 
 namespace EscapeRoom
 {
-    // Minimal first-person controller for the escape room: WASD move via a
-    // CharacterController, mouse look (yaw on the body, pitch on the camera).
-    // Look can be frozen by the PlayerInteractor during a drag.
     [RequireComponent(typeof(CharacterController))]
     public class FirstPersonController : MonoBehaviour
     {

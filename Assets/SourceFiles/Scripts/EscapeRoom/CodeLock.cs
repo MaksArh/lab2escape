@@ -3,8 +3,6 @@ using UnityEngine.Events;
 
 namespace EscapeRoom
 {
-    // The safe lock: reads its DigitWheels and opens when they match the target
-    // code. With autoCheck off, call Submit() from a physical "enter" button.
     public class CodeLock : MonoBehaviour
     {
         [SerializeField] private DigitWheel[] wheels;

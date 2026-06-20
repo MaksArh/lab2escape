@@ -5,9 +5,6 @@ using UnityEngine.InputSystem;
 
 namespace EscapeRoom
 {
-    // Numbered hotbar. Picked-up items take a slot; press the slot number to
-    // toggle it active (only one active at a time). The active item's model is
-    // shown at holdPoint, others are hidden. Items are consumed on use.
     public class Hotbar : MonoBehaviour
     {
         private static readonly Key[] SlotKeys =

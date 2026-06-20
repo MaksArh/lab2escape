@@ -2,8 +2,6 @@ using UnityEngine;
 
 namespace EscapeRoom
 {
-    // Base for anything the crosshair can target. Subclasses override only the
-    // inputs they actually use; the PlayerInteractor drives these callbacks.
     public abstract class Interactable : MonoBehaviour
     {
         [SerializeField] private string prompt = "Взаимодействовать";
@@ -13,7 +11,6 @@ namespace EscapeRoom
         public virtual string Prompt => prompt;
         public bool IsInteractable { get => interactable; set => interactable = value; }
 
-        // True if this object consumes mouse drag while the primary button is held.
         public virtual bool UsesDrag => false;
 
         public virtual void OnFocusEnter() { }

@@ -3,9 +3,6 @@ using UnityEngine.InputSystem;
 
 namespace EscapeRoom
 {
-    // Raycasts from the screen centre (the crosshair) each frame, tracks the
-    // focused Interactable, and routes mouse input to it. While dragging it
-    // freezes camera look so the dial/drawer does not also swing the view.
     public class PlayerInteractor : MonoBehaviour
     {
         [SerializeField] private Camera cam;

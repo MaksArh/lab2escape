@@ -2,8 +2,6 @@ using UnityEngine;
 
 namespace EscapeRoom
 {
-    // Win state: show the win panel and free the cursor. Wire DoorLock.onOpened
-    // to Win().
     public class GameManager : MonoBehaviour
     {
         [SerializeField] private InteractionHUD hud;

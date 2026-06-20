@@ -3,8 +3,6 @@ using UnityEngine.Events;
 
 namespace EscapeRoom
 {
-    // A pickup that goes into the Hotbar (the disc, the key). LMB picks it up;
-    // the Hotbar parents it to the hold point and shows/hides its model.
     public class Carryable : Interactable
     {
         [SerializeField] private string itemId = "key";

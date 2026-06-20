@@ -3,9 +3,6 @@ using UnityEngine.Events;
 
 namespace EscapeRoom
 {
-    // The tape / cassette player. With the disc selected in the hotbar, LMB
-    // inserts it: the disc is consumed, a song plays, and onPlayed fires (used to
-    // reveal the digit hidden in the lyrics).
     public class TapePlayer : Interactable
     {
         [SerializeField] private Hotbar hotbar;

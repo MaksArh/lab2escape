@@ -5,8 +5,6 @@ namespace EscapeRoom
 {
     public enum DragAxis { Horizontal, Vertical }
 
-    // Mechanic C/D: hold LMB and drag the mouse along the chosen axis to slide a
-    // drawer / curtain / cover open. Progress runs 0..1; the end opens it once.
     public class DragDrawer : Interactable
     {
         [SerializeField] private DragAxis axis = DragAxis.Vertical;
